@@ -45,5 +45,3 @@ By the end of this course, students will be able to:
 6. Basic Statistics  
 7. Introduction to Machine Learning  
 
-## �
-
